@@ -1161,6 +1161,7 @@ function showLightboxImg(){
     vidEl.removeAttribute('src');
     imgEl.style.display='block';
     imgEl.src=item.src;
+    imgEl.alt=item.caption;
   }
   document.getElementById('lightboxCaption').textContent=item.caption;
   document.getElementById('lightboxCount').textContent=(crIndex+1)+' / '+photos.length;
